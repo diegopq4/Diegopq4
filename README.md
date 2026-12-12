@@ -1,16 +1,31 @@
-## Hi there 👋
+¡Hola!  Soy Diego
 
-<!--
-**diegopq4/Diegopq4** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ Estudiante de Actuaría y Ciencia de Datos.
 
-Here are some ideas to get you started:
+Me interesa el análisis de datos, la estadística, las matemáticas aplicadas y el desarrollo de soluciones computacionales para la toma de decisiones.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ Áreas de interés
+
+* Análisis estadístico y ciencia de datos.
+* Modelación matemática y financiera.
+* Probabilidad y simulación Monte Carlo.
+* Cadenas de Markov.
+* Bases de datos y SQL.
+* Análisis y gestión de riesgos.
+
+ Herramientas y tecnologías
+
+* Python
+* SQL
+* PostgreSQL
+* Git y GitHub
+* Excel
+* Google Colab
+
+ Proyectos
+
+Próximamente encontrarás aquí mis tres proyectos de portafolio profesional, enfocados en actuaría, ciencia de datos y análisis de riesgos.
+
+ Objetivo profesional
+
+Desarrollar habilidades analíticas y técnicas para transformar datos en información útil, construir modelos matemáticos y estadísticos y contribuir a la solución de problemas en el ámbito financiero y empresarial.
